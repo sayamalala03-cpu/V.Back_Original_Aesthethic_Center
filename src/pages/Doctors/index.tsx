@@ -35,6 +35,10 @@ export default function Doctors() {
         <p className="t-eyebrow">Our team</p>
         <h1 className="t-h1">The people behind your care</h1>
         <p className="t-bio">Meet the practitioners who guide consultations and treatment at V.Back Original Aesthetic Center.</p>
+        <p className="t-note" role="note">
+          Sample team for a fictional clinic. The names, titles and credentials are illustrative. They are not real practitioners, and
+          none has been verified.
+        </p>
       </header>
       {members.length === 0 ? (
         <p className="t-note">Our team profiles will be introduced here soon.</p>

@@ -1,0 +1,25 @@
+/* Sample inner pages: About, Contact, Journal, Consultation. Builds on pages.css. */
+.in-split { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7); align-items: start; padding-bottom: var(--s-8); }
+.in-split figure { margin: 0; }
+.in-split figcaption { margin-top: var(--s-3); font-size: 13px; color: var(--ink-soft); }
+.in-split .in-pics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); align-items: end; }
+.in-split .in-pics figure:nth-child(2) { margin-bottom: var(--s-8); }
+.in-text p { margin: 0 0 var(--s-4); max-width: 58ch; color: var(--ink-soft); font-size: 18px; line-height: 1.7; }
+.in-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.in-list li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
+.in-list h3 { margin: 0; font: 400 clamp(24px, 2.6vw, 32px)/1.15 var(--font-display); }
+.in-list p { margin: 0; max-width: 56ch; color: var(--ink-soft); }
+.in-list .pg-n { color: var(--accent); }
+.in-block { padding-bottom: var(--s-8); }
+.in-form { display: grid; gap: var(--s-5); max-width: 640px; }
+.in-form label { display: grid; gap: var(--s-2); font: 600 12px/1.2 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+.in-form input, .in-form select, .in-form textarea {
+  font: 400 17px/1.4 var(--font-body); letter-spacing: 0; text-transform: none; color: var(--ink);
+  padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: transparent; width: 100%; box-sizing: border-box;
+}
+.in-form textarea { min-height: 120px; resize: vertical; }
+.in-ok { padding: var(--s-4) var(--s-5); border: 1px solid var(--gold); border-radius: 10px; color: var(--ink); max-width: 640px; }
+@media (min-width: 900px) {
+  .in-split { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: var(--s-9, 96px); }
+  .in-list li { grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1.2fr); align-items: baseline; }
+}

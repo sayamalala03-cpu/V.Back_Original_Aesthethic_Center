@@ -16,7 +16,7 @@
   --scrim: 248 245 239;            /* the page ground, as RGB, for the readability wash */
   --base: .15s;                    /* when the entrance starts; later while the curtain plays */
   position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center;
-  padding-top: var(--nav-h); padding-bottom: clamp(56px, 9vh, 104px); overflow: hidden; isolation: isolate;
+  padding-top: calc(var(--nav-h) + clamp(32px, 6vh, 72px)); padding-bottom: clamp(56px, 9vh, 104px); overflow: hidden; isolation: isolate;
 }
 .hm-hero[data-intro="true"] { --base: 1.45s; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hm-hero { --scrim: 28 25 21; } }
