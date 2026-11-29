@@ -10,7 +10,10 @@ export type CategoryLayout = 'gaze' | 'profile' | 'contour' | 'sculpt' | 'refine
  */
 export interface TreatmentDetail {
   overview?: string[]
+  /** Who this may suit. Always subject to individual professional assessment. */
   assessment?: string[]
+  /** What to expect at the consultation and procedure. */
+  expect?: string[]
   risks?: string[]
   recovery?: string[]
 }

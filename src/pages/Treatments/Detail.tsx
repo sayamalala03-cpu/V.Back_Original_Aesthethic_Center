@@ -14,12 +14,20 @@ import type { Treatment, TreatmentCategory } from '../../types/treatment'
 const PENDING: Record<string, string> = {
   intro: 'A description for this treatment has not been supplied yet.',
   overview: 'The procedure overview is reserved for a description written or approved by qualified medical professionals.',
-  assessment: 'Details of the assessment for this treatment are reserved for qualified medical professionals to supply.',
+  assessment: 'Who this treatment may suit is reserved for qualified medical professionals to write and approve.',
+  expect: 'What to expect at the consultation and during the procedure is reserved for qualified medical professionals to write and approve.',
   risks: 'Possible risks and limitations are reserved for qualified medical professionals to write and approve. Nothing is stated here until they do.',
   recovery: 'Recovery and aftercare information is reserved for qualified medical professionals to write and approve. Nothing is stated here until they do.',
 }
 
 /** True for statements that are only a general principle, not treatment-specific clinical information. */
+/** General answers only. None is treatment-specific clinical information. */
+const FAQS = [
+  { q: 'Is this page medical advice?', a: 'No. It is preliminary portfolio copy for a fictional clinic. It does not describe any real procedure, risk, recovery period or result.' },
+  { q: 'How do I find out whether a treatment is suitable?', a: 'Only through an individual assessment by a qualified professional. A consultation is the place to start, and nothing is decided before you have been assessed.' },
+  { q: 'Where are the risks and recovery details?', a: 'Those sections are reserved for qualified medical professionals to write and approve. Nothing is stated here until they do.' },
+]
+
 const GENERAL_ASSESSMENT = 'Each procedure requires individual professional assessment. A qualified professional decides, after examining you, whether any treatment is suitable.'
 
 /** Editable structure: five sections per treatment, filled from `treatment.detail` and `treatment.summary`. */
@@ -31,7 +39,8 @@ export default function TreatmentDetailPage({ category: c, treatment: t }: { cat
   const sections: { id: string; title: string; body?: string[]; general?: string; }[] = [
     { id: 'intro', title: 'Treatment introduction', body: t.summary ? [t.summary] : undefined },
     { id: 'overview', title: 'Procedure overview', body: d.overview },
-    { id: 'assessment', title: 'Professional assessment', body: d.assessment, general: GENERAL_ASSESSMENT },
+    { id: 'assessment', title: 'Who this may suit', body: d.assessment, general: GENERAL_ASSESSMENT },
+    { id: 'expect', title: 'What to expect', body: d.expect },
     { id: 'risks', title: 'Possible risks and limitations', body: d.risks },
     { id: 'recovery', title: 'Recovery and aftercare', body: d.recovery },
   ]
@@ -61,7 +70,7 @@ export default function TreatmentDetailPage({ category: c, treatment: t }: { cat
       <div className="td-body wrap">
         <nav className="td-toc" aria-label="On this page">
           <ol>
-            {sections.map((s, i) => (
+            {[...sections, { id: 'faq', title: 'Frequently asked questions' }].map((s, i) => (
               <li key={s.id}><a href={`#${s.id}`}><span className="tx-num">{String(i + 1).padStart(2, '0')}</span>{s.title}</a></li>
             ))}
           </ol>
@@ -82,6 +91,17 @@ export default function TreatmentDetailPage({ category: c, treatment: t }: { cat
               </section>
             </Reveal>
           ))}
+          <Reveal>
+            <section id="faq" className="td-sec" aria-labelledby="faq-h">
+              <h2 id="faq-h" className="tx-h3">Frequently asked questions</h2>
+              {FAQS.map((f) => (
+                <details key={f.q} className="td-faq">
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </section>
+          </Reveal>
         </div>
       </div>
 
