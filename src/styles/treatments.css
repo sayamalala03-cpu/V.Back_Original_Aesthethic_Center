@@ -224,3 +224,13 @@
   .tc-frame img, .tx-arr, .tc-item, .td-toc a { transition: none; }
   .tc-frame:hover img { transform: none; }
 }
+
+/* FAQ on treatment pages */
+.td-faq { border-top: 1px solid var(--line); padding-block: var(--s-4); }
+.td-faq:last-of-type { border-bottom: 1px solid var(--line); }
+.td-faq summary { cursor: pointer; font: 400 clamp(18px, 2vw, 22px)/1.3 var(--font-display); list-style: none; display: flex; justify-content: space-between; gap: var(--s-4); }
+.td-faq summary::-webkit-details-marker { display: none; }
+.td-faq summary::after { content: "+"; color: var(--accent); flex: none; }
+.td-faq[open] summary::after { content: "–"; }
+.td-faq summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.td-faq p { margin: var(--s-3) 0 0; max-width: 58ch; color: var(--ink-soft); }
