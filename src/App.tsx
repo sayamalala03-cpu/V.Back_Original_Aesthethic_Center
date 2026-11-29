@@ -14,7 +14,7 @@ import { PlaceholderPage } from './components/shared/PlaceholderPage'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <Routes>
         <Route element={<Layout />}>
           <Route path={routes.home} element={<Home />} />

@@ -6,6 +6,9 @@
  * They show no real person, patient, clinician, clinic, product or result, and every alt text says so.
  * They have no sound. Keep clips short and small (under about 500 KB each).
  */
+/** '/' normally, or the sub-folder when hosted on GitHub Pages. */
+const BASE = import.meta.env.BASE_URL
+
 export interface Film {
   id: string
   /** H.264 .mp4 with no audio track. */
@@ -25,31 +28,31 @@ export interface Film {
 
 export const films = {
   reception: {
-    id: 'reception', src: '/films/film-reception.mp4', poster: '/films/film-reception-poster.jpg',
+    id: 'reception', src: `${BASE}films/film-reception.mp4`, poster: `${BASE}films/film-reception-poster.jpg`,
     width: 1280, height: 720, seconds: 8, title: 'Reception',
     alt: 'AI-generated concept film: the camera glides toward a curved marble reception desk under a gold V.Back sign, where a receptionist smiles. It is not a real clinic or person.',
     focal: '50% 50%',
   },
   serum: {
-    id: 'serum', src: '/films/film-serum.mp4', poster: '/films/film-serum-poster.jpg',
+    id: 'serum', src: `${BASE}films/film-serum.mp4`, poster: `${BASE}films/film-serum-poster.jpg`,
     width: 720, height: 672, seconds: 5, title: 'The serum',
     alt: 'AI-generated concept film: a gold-capped serum bottle turns among ribbons of amber liquid and floating droplets. It is a brand concept, not a confirmed clinic product.',
     focal: '50% 50%',
   },
   portrait: {
-    id: 'portrait', src: '/films/film-portrait.mp4', poster: '/films/film-portrait-poster.jpg',
+    id: 'portrait', src: `${BASE}films/film-portrait.mp4`, poster: `${BASE}films/film-portrait-poster.jpg`,
     width: 1280, height: 720, seconds: 8, title: 'Skin, in soft light',
     alt: 'AI-generated concept film: a woman in profile looks down, her skin glowing against a blurred champagne background. She is not a real patient or client.',
     focal: '28% 50%',
   },
   room: {
-    id: 'room', src: '/films/film-treatment-room.mp4', poster: '/films/film-treatment-room-poster.jpg',
+    id: 'room', src: `${BASE}films/film-treatment-room.mp4`, poster: `${BASE}films/film-treatment-room-poster.jpg`,
     width: 576, height: 1024, seconds: 10, title: 'Treatment room',
     alt: 'AI-generated concept film: the camera passes a flower table and an arched alcove to a cream treatment chair beside a device cart. It is not a real clinic.',
     focal: '50% 50%',
   },
   clinician: {
-    id: 'clinician', src: '/films/film-clinician.mp4', poster: '/films/film-clinician-poster.jpg',
+    id: 'clinician', src: `${BASE}films/film-clinician.mp4`, poster: `${BASE}films/film-clinician-poster.jpg`,
     width: 576, height: 1024, seconds: 10, title: 'In the clinic',
     alt: 'AI-generated concept film: a clinician in blue scrubs, a mask and magnifying loupes works with fine instruments. This is not a real clinician or procedure.',
     focal: '40% 50%',
