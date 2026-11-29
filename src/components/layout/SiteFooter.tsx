@@ -105,17 +105,25 @@ export function SiteFooter() {
 
           <div>
             <h2 className="foot-h">Visit &amp; contact</h2>
-            <ul className="foot-list foot-rows">
-              {contactRows().map((r) => (
-                <RowItem key={r.label} row={r} />
-              ))}
-            </ul>
-            <h2 className="foot-h">Follow</h2>
-            <ul className="foot-list foot-rows">
-              {socialRows().map((r) => (
-                <RowItem key={r.label} row={r} />
-              ))}
-            </ul>
+            {contactRows().some((r) => r.text) ? (
+              <ul className="foot-list foot-rows">
+                {contactRows().filter((r) => r.text).map((r) => (
+                  <RowItem key={r.label} row={r} />
+                ))}
+              </ul>
+            ) : (
+              <p className="foot-note">Sample site for a fictional clinic, so no address, phone number or email is listed.</p>
+            )}
+            {socialRows().some((r) => r.text) && (
+              <>
+                <h2 className="foot-h">Follow</h2>
+                <ul className="foot-list foot-rows">
+                  {socialRows().filter((r) => r.text).map((r) => (
+                    <RowItem key={r.label} row={r} />
+                  ))}
+                </ul>
+              </>
+            )}
           </div>
         </div>
 

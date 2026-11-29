@@ -90,10 +90,10 @@ export const images = {
   'laser-hero': gen('laser-hero', 'treatments/laser', 712, 446, [426, 712], 'a surgical light above a monitor in a clean ivory treatment room, made for the laser and energy-based chapter. It shows no real device or result.', 'scene', { focal: '50% 50%' }),
 
   // team: portrait frames only. Never a stand-in face. Replace each with the person's own supplied photograph.
-  'team-mendoza-reyes': ph('team-mendoza-reyes', 'team', 1200, 1500, 'a portrait of Dr. Mendoza-Reyes. The clinic will supply the photograph', 'portrait', { focal: '50% 25%' }),
-  'team-santos': ph('team-santos', 'team', 1200, 1500, 'a portrait of Dr. Santos. The clinic will supply the photograph', 'portrait', { focal: '50% 25%' }),
-  'team-bautista': ph('team-bautista', 'team', 1200, 1500, 'a portrait of Camille Joy Bautista. The clinic will supply the photograph', 'portrait', { focal: '50% 25%' }),
-  'team-villanueva': ph('team-villanueva', 'team', 1200, 1500, 'a portrait of Marites "Tess" Villanueva. The clinic will supply the photograph', 'portrait', { focal: '50% 25%' }),
+  'team-mendoza-reyes': ph('team-mendoza-reyes', 'team', 1200, 1500, 'a portrait of Dr. Mendoza-Reyes. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
+  'team-santos': ph('team-santos', 'team', 1200, 1500, 'a portrait of Dr. Santos. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
+  'team-bautista': ph('team-bautista', 'team', 1200, 1500, 'a portrait of Camille Joy Bautista. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
+  'team-villanueva': ph('team-villanueva', 'team', 1200, 1500, 'a portrait of Marites "Tess" Villanueva. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
   'team-portrait-placeholder': ph('team-portrait-placeholder', 'team', 1200, 1500, 'a doctor portrait. The clinic will supply the real photograph', 'portrait', { focal: '50% 25%' }),
 
   // gallery: clinic environment only. Patient results need consent entries (see rules in lib/images.ts).

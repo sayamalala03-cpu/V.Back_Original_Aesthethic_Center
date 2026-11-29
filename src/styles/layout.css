@@ -407,6 +407,7 @@ html.menu-open .site-nav {
 }
 
 /* Placeholder rows: clearly not real, never a link. */
+.foot-note { margin: 0; max-width: 30ch; color: #B9AB96; font-size: 15px; line-height: 1.6; }
 .foot-ph { color: #B9AB96; font-style: italic; font-size: 15px; }
 
 .foot-disclaimer {

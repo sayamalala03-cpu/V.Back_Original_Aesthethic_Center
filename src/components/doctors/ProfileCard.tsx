@@ -27,7 +27,7 @@ export function ProfileCard({ member, delay = 0 }: Props) {
           <Link className="t-link" to={routes.doctor(member.slug)}>
             View profile
           </Link>
-          {member.status === 'draft' && <span className="t-draft">Draft · not public</span>}
+          {member.status === 'draft' && <span className="t-draft">Sample profile</span>}
         </div>
       </article>
     </Reveal>
