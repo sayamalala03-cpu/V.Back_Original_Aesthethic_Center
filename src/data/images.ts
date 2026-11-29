@@ -14,6 +14,9 @@ import type { ImageEntry, ImageFolder, ImageSubject } from '../types/image'
  * restrained gold lighting, modern equipment, minimalist compositions.
  * Keep one consistent grade across the whole site.
  */
+/** '/' normally, or the sub-folder when hosted on GitHub Pages. */
+const BASE = import.meta.env.BASE_URL
+
 function ph(
   id: string,
   folder: ImageFolder,
@@ -31,7 +34,7 @@ function ph(
     status: 'placeholder',
     subject,
     alt: `Placeholder for ${what}`,
-    fallback: `/images/${folder}/${id}.svg`,
+    fallback: `${BASE}images/${folder}/${id}.svg`,
     ...extra,
   }
 }
@@ -52,11 +55,11 @@ function gen(
   subject: ImageSubject = 'scene',
   extra: Partial<ImageEntry> = {},
 ): ImageEntry {
-  const list = (ext: string) => widths.map((w) => ({ src: `/images/${folder}/${id}${w === width ? '' : `-${w}`}.${ext}`, width: w }))
+  const list = (ext: string) => widths.map((w) => ({ src: `${BASE}images/${folder}/${id}${w === width ? '' : `-${w}`}.${ext}`, width: w }))
   return {
     id, folder, width, height, status: 'original', subject,
     alt: `AI-generated concept image: ${alt}`,
-    fallback: `/images/${folder}/${id}.jpg`,
+    fallback: `${BASE}images/${folder}/${id}.jpg`,
     avif: list('avif'), webp: list('webp'), jpg: list('jpg'),
     ...extra,
   }
@@ -118,4 +121,4 @@ export const categoryImages: Record<string, ImageId> = {
   'laser-and-energy-based': 'laser-hero',
 }
 
-export const FALLBACK_IMAGE = '/images/fallback.svg'
+export const FALLBACK_IMAGE = `${BASE}images/fallback.svg`
