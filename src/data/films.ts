@@ -27,6 +27,12 @@ export interface Film {
 }
 
 export const films = {
+  hero: {
+    id: 'hero', src: `${BASE}films/film-hero.mp4`, poster: `${BASE}films/film-hero-poster.jpg`,
+    width: 576, height: 720, seconds: 16, title: 'Radiance',
+    alt: 'AI-generated concept film: a smiling woman with her hair up turns toward the camera among drifting champagne silk and soft golden light. She is not a real patient or client.',
+    focal: '50% 35%',
+  },
   reception: {
     id: 'reception', src: `${BASE}films/film-reception.mp4`, poster: `${BASE}films/film-reception-poster.jpg`,
     width: 1280, height: 720, seconds: 8, title: 'Reception',
