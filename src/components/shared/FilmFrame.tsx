@@ -8,7 +8,7 @@ import type { Film } from '../../data/films'
  * - Always has a visible pause / play button, so nobody is stuck with motion they cannot stop.
  * - If the file cannot play, the poster image stays.
  */
-export function FilmFrame({ film }: { film: Film }) {
+export function FilmFrame({ film, preload = 'none' }: { film: Film; /** 'auto' for a film at the top of the page. */ preload?: 'none' | 'metadata' | 'auto' }) {
   const ref = useRef<HTMLVideoElement>(null)
   const userPaused = useRef(false)
   const [playing, setPlaying] = useState(false)
@@ -55,7 +55,7 @@ export function FilmFrame({ film }: { film: Film }) {
         muted
         loop
         playsInline
-        preload="none"
+        preload={preload}
         disablePictureInPicture
         aria-label={film.alt}
         style={film.focal ? { objectPosition: film.focal } : undefined}
