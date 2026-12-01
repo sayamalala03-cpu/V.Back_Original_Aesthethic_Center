@@ -1,5 +1,7 @@
 import { RevealHeading } from '../../animations/RevealHeading'
 import { Reveal } from '../../animations/Reveal'
+import { FilmFrame } from '../shared/FilmFrame'
+import { films } from '../../data/films'
 import { approachSteps } from '../../data/home'
 import { SampleTag } from './Story'
 
@@ -23,6 +25,13 @@ export function Approach() {
           ))}
         </ol>
       </div>
+      {/* A wide, cinematic look at the treatment room */}
+      <Reveal className="wrap hm-ap-wide">
+        <figure className="hm-wide-fig">
+          <div className="hm-wide-media"><FilmFrame film={films.room} /></div>
+          <figcaption className="hm-wide-cap"><b>The treatment room</b><span>AI-generated concept film. Not a real clinic.</span></figcaption>
+        </figure>
+      </Reveal>
     </section>
   )
 }
