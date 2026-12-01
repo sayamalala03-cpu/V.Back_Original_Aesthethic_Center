@@ -184,3 +184,22 @@
   .hm-curtain { display: none; }
   .hm-bg-in, .hm-ln-in, .hm-in, .hm-ring, .hm-stage .hm-fallback { animation: none; }
 }
+
+/* ---------- Story: the reception film as the section background ---------- */
+.hm-story {
+  position: relative; isolation: isolate; overflow: hidden;
+  --ink: #F6EFE3; --ink-soft: #D9CDBA; --accent: #E8D8BD; --line: rgb(255 255 255 / .22);
+  color: var(--ink);
+}
+.hm-story-bg { position: absolute; inset: 0; z-index: -2; background: #1d1813; }
+.hm-story-bg .fl-media { position: absolute; inset: 0; height: 100%; border-radius: 0; }
+.hm-story-bg .fl-btn { left: auto; right: max(var(--gut), 16px); bottom: 56px; z-index: 3; }
+.hm-story-scrim {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgb(20 16 12 / .72) 0%, rgb(20 16 12 / .6) 50%, rgb(20 16 12 / .78) 100%);
+}
+@media (min-width: 960px) {
+  .hm-story-scrim { background: linear-gradient(90deg, rgb(20 16 12 / .8) 0%, rgb(20 16 12 / .62) 55%, rgb(20 16 12 / .5) 100%); }
+}
+.hm-story .hm-ph { color: var(--champagne); border-color: rgb(232 216 189 / .55); }
+.hm-story-note { margin: var(--s-7) auto 0; font-size: 12px; letter-spacing: .03em; color: #CFC3AF; }

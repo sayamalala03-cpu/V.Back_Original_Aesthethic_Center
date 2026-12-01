@@ -4,6 +4,8 @@ import { ImageReveal } from '../../animations/ImageReveal'
 import { RevealHeading } from '../../animations/RevealHeading'
 import { Parallax } from '../../animations/Parallax'
 import { ScrubText } from './ScrubText'
+import { FilmFrame } from '../shared/FilmFrame'
+import { films } from '../../data/films'
 import { beliefs, story } from '../../data/home'
 
 /** One small tag per section: the content is sample text for a fictional clinic. */
@@ -13,7 +15,10 @@ export function SampleTag({ children = 'Sample content' }: { children?: string }
 
 export function Story() {
   return (
-    <section className="section" id="story" aria-labelledby="hm-story-h">
+    <section className="section hm-story" id="story" aria-labelledby="hm-story-h">
+      {/* The reception film plays behind the whole section; a dark wash keeps the words easy to read */}
+      <div className="hm-story-bg"><FilmFrame film={films.reception} threshold={0.05} /></div>
+      <div className="hm-story-scrim" aria-hidden="true" />
       <div className="wrap hm-story-grid">
         <div className="hm-story-text">
           <Reveal className="hm-head">
@@ -44,6 +49,7 @@ export function Story() {
           </Reveal>
         ))}
       </div>
+      <p className="wrap hm-story-note">Background: AI-generated concept film. Not a real clinic or staff member.</p>
     </section>
   )
 }
