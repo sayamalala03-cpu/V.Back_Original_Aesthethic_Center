@@ -12,8 +12,8 @@ export function Standards() {
     <section className="section" id="standards" aria-labelledby="hm-std-h">
       <div className="wrap hm-std-grid">
         <div className="hm-std-vis" aria-hidden="true">
-          <ImageReveal className="hm-std-a"><Picture id="clinic-technology" sizes="(min-width: 960px) 40vw, 90vw" /></ImageReveal>
-          <ImageReveal className="hm-std-b" delay={0.2}><Picture id="gallery-environment-01" sizes="20vw" style={{ height: '100%' }} /></ImageReveal>
+          <ImageReveal className="hm-std-a"><Picture id="brand-clinician" sizes="(min-width: 960px) 40vw, 90vw" /></ImageReveal>
+          <ImageReveal className="hm-std-b" delay={0.2}><Picture id="brand-serum" sizes="20vw" style={{ height: '100%' }} /></ImageReveal>
         </div>
         <div className="hm-std-cols">
           <Reveal className="hm-head">

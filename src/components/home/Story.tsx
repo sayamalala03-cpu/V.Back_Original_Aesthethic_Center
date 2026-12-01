@@ -26,10 +26,10 @@ export function Story() {
         </div>
         <div className="hm-collage" aria-hidden="true">
           <Parallax travel={-26}>
-            <ImageReveal className="hm-collage-a"><Picture id="clinic-consultation" sizes="(min-width: 960px) 28vw, 80vw" style={{ height: '100%' }} /></ImageReveal>
+            <ImageReveal className="hm-collage-a"><Picture id="brand-reception" sizes="(min-width: 960px) 28vw, 80vw" style={{ height: '100%' }} /></ImageReveal>
           </Parallax>
           <Parallax className="hm-collage-b-px" travel={34}>
-            <ImageReveal className="hm-collage-b" delay={0.2}><Picture id="clinic-reception" sizes="(min-width: 960px) 20vw, 50vw" /></ImageReveal>
+            <ImageReveal className="hm-collage-b" delay={0.2}><Picture id="brand-treatment-room" sizes="(min-width: 960px) 20vw, 50vw" /></ImageReveal>
           </Parallax>
         </div>
       </div>

@@ -4,6 +4,7 @@
 .fl-fig { margin: 0; display: grid; gap: var(--s-3); }
 .fl-media { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--r-md); }
 .fl-video { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--surface); }
+.fl--hero .fl-media { aspect-ratio: 4 / 5; border-radius: var(--r-arch); }
 .fl--reception .fl-media { aspect-ratio: 16 / 10; }
 .fl--serum .fl-media { aspect-ratio: 1 / 1; }
 .fl--portrait .fl-media, .fl--room .fl-media, .fl--clinician .fl-media { aspect-ratio: 4 / 5; }
@@ -29,5 +30,6 @@
   .fl--portrait { grid-column: 1 / 5; }
   .fl--room { grid-column: 5 / 9; margin-top: var(--s-8); }
   .fl--clinician { grid-column: 9 / 13; }
+  .fl--hero { grid-column: 5 / 9; }
 }
 @media (prefers-reduced-motion: reduce) { .fl-btn { transition: none; } }

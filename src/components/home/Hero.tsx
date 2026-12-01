@@ -1,9 +1,6 @@
 import { type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { Picture } from '../shared/Picture'
-import { FilmFrame } from '../shared/FilmFrame'
-import { films } from '../../data/films'
-import { Parallax } from '../../animations/Parallax'
 import { site } from '../../data/site'
 import { routes } from '../../lib/routes'
 
@@ -12,13 +9,14 @@ export function Hero({ intro = false }: { intro?: boolean }) {
 
   return (
     <section className="hm-hero" data-intro={intro ? 'true' : 'false'} aria-labelledby="hm-h1">
-      {/* Layer 1: full-screen editorial photograph, drifting slowly as you scroll */}
-      <div className="hm-bg" aria-hidden="true">
-        <Parallax className="hm-bg-px" travel={70} from="top">
+      {/* The photograph. Photo on top on phones and tablets; the full background on desktop. */}
+      <div className="hm-photo">
+        <div className="hm-bg" aria-hidden="true">
           <div className="hm-bg-in"><Picture id="hero-main" sizes="100vw" style={{ height: '100%' }} /></div>
-        </Parallax>
+        </div>
+        <p className="hm-bg-note">AI-generated concept image. Not real people or a real clinic.</p>
       </div>
-      {/* Layer 2: a soft wash so the headline is always easy to read */}
+      {/* A soft wash (desktop only) so the headline is always easy to read */}
       <div className="hm-scrim" aria-hidden="true" />
 
       <div className="wrap hm-hero-grid">
@@ -34,19 +32,6 @@ export function Hero({ intro = false }: { intro?: boolean }) {
             <Link className="btn btn-cta btn-lg" to={routes.consultation}><i className="dot" aria-hidden="true" />{site.hero.primaryCta} <span className="arr" aria-hidden="true">→</span></Link>
             <Link className="btn btn-ghost btn-lg" to={routes.treatments}>{site.hero.secondaryCta}</Link>
           </div>
-        </div>
-
-        <div className="hm-hero-visual">
-          {/* Layer 3: frosted arch, the frame for the film */}
-          <div className="hm-ring" aria-hidden="true" />
-          {/* Layer 4: the hero film in an arch (still image when motion is reduced or data saver is on) */}
-          <div className="hm-film hm-in" style={i(5)}>
-            <FilmFrame film={films.hero} preload="auto" />
-          </div>
-          <Parallax className="hm-px-abs" travel={-30} from="top">
-            <div className="hm-chip hm-in" style={i(7)}><i />Skin health · Aesthetic care</div>
-          </Parallax>
-          <p className="hm-film-note hm-in" style={i(8)}>AI-generated concept film. Not a real patient.</p>
         </div>
       </div>
       <div className="hm-cue" aria-hidden="true"><i />Scroll</div>
