@@ -113,7 +113,7 @@
 @media (min-width: 768px) { .hm-belief { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap); } }
 
 /* ---------- Specialties ---------- */
-.hm-specialties { padding-top: 0; }
+.hm-specialties { padding-top: var(--s-8); }
 .hm-cats { margin-top: var(--s-8); }
 .hm-cat { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-3); padding-block: var(--s-6); border-top: 1px solid var(--line); }
 .hm-cats > div:last-child .hm-cat { border-bottom: 1px solid var(--line); }
@@ -203,3 +203,12 @@
 }
 .hm-story .hm-ph { color: var(--champagne); border-color: rgb(232 216 189 / .55); }
 .hm-story-note { margin: var(--s-7) auto 0; font-size: 12px; letter-spacing: .03em; color: #CFC3AF; }
+
+/* ---------- Specialties: the Radiance film stays in view behind the list while you scroll ---------- */
+.hm-specialties { position: relative; isolation: isolate; }
+.hm-spec-bg { position: absolute; inset: 0; z-index: -2; }
+.hm-spec-bg .fl-media { position: sticky; top: 0; height: 100vh; height: 100svh; border-radius: 0; background: var(--surface); }
+.hm-spec-bg .fl-btn { left: auto; right: max(var(--gut), 16px); bottom: 24px; }
+.hm-spec-scrim { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: color-mix(in srgb, var(--bg) 80%, transparent); }
+@supports not (background: color-mix(in srgb, red 50%, blue)) { .hm-spec-scrim { background: rgb(248 245 239 / .8); } }
+.hm-spec-note { margin: var(--s-6) 0 0; font-size: 12px; letter-spacing: .03em; color: var(--ink-soft); }

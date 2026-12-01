@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { RevealHeading } from '../../animations/RevealHeading'
 import { Reveal } from '../../animations/Reveal'
+import { FilmFrame } from '../shared/FilmFrame'
+import { films } from '../../data/films'
 import { categories } from '../../data/treatments'
 import { routes } from '../../lib/routes'
 import { SampleTag } from './Story'
@@ -10,6 +12,9 @@ const kindLabel = { surgical: 'Surgical', 'non-surgical': 'Non-surgical', mixed:
 export function Specialties() {
   return (
     <section className="section hm-specialties" id="specialties" aria-labelledby="hm-sp-h">
+      {/* The whole "Radiance" film stays in view behind the list while you scroll; an ivory wash keeps the words easy to read */}
+      <div className="hm-spec-bg"><FilmFrame film={films.hero} threshold={0.05} /></div>
+      <div className="hm-spec-scrim" aria-hidden="true" />
       <div className="wrap">
         <Reveal className="hm-head">
           <p className="eyebrow">Our specialties</p>
@@ -34,6 +39,7 @@ export function Specialties() {
           ))}
         </div>
         <div className="hm-more"><Link className="tlink" to={routes.treatments}>See all treatments</Link></div>
+        <p className="hm-spec-note">Background: AI-generated concept film. Not a real patient.</p>
       </div>
     </section>
   )
