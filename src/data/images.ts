@@ -67,7 +67,7 @@ function gen(
 
 export const images = {
   // hero
-  'hero-main': ph('hero-main', 'hero', 1600, 2000, 'the main hero photograph: a calm ivory interior with soft gold light', 'scene', { priority: true, focal: '50% 30%' }),
+  'hero-main': gen('hero-main', 'hero', 2847, 1176, [640, 1280, 1920, 2847], 'three women in soft beige clothing stand together in a bright ivory-and-gold clinic reception with a marble wall and white flowers. They are not real patients, clients or staff, and the room is not a real clinic.', 'scene', { priority: true, focal: '72% 40%' }),
   'hero-accent': ph('hero-accent', 'hero', 900, 1000, 'a smaller hero detail photograph', 'scene'),
 
   // clinic (replace with real photographs of the clinic)
