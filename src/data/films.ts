@@ -63,6 +63,36 @@ export const films = {
     alt: 'AI-generated concept film: a clinician in blue scrubs, a mask and magnifying loupes works with fine instruments. This is not a real clinician or procedure.',
     focal: '40% 50%',
   },
+  catEye: {
+    id: 'catEye', src: `${BASE}films/film-cat-eye.mp4`, poster: `${BASE}films/film-cat-eye-poster.jpg`,
+    width: 640, height: 750, seconds: 8, title: 'Eye surgery',
+    alt: 'AI-generated concept film: a close-up of eyes behind a sheer white veil moving in soft light. It shows no real patient or procedure.',
+    focal: '50% 40%',
+  },
+  catRhino: {
+    id: 'catRhino', src: `${BASE}films/film-cat-rhino.mp4`, poster: `${BASE}films/film-cat-rhino-poster.jpg`,
+    width: 640, height: 750, seconds: 8, title: 'Rhinoplasty',
+    alt: 'AI-generated concept film: a woman in profile with her eyes closed against a champagne backdrop. It shows no real patient or procedure.',
+    focal: '50% 40%',
+  },
+  catFace: {
+    id: 'catFace', src: `${BASE}films/film-cat-face.mp4`, poster: `${BASE}films/film-cat-face-poster.jpg`,
+    width: 640, height: 750, seconds: 8, title: 'Face lifting and contouring',
+    alt: 'AI-generated concept film: a smiling woman with a pearl earring touches her cheek in soft light. It shows no real patient or procedure.',
+    focal: '50% 40%',
+  },
+  catBody: {
+    id: 'catBody', src: `${BASE}films/film-cat-body.mp4`, poster: `${BASE}films/film-cat-body-poster.jpg`,
+    width: 640, height: 750, seconds: 8, title: 'Body contouring',
+    alt: 'AI-generated concept film: a figure in cream sportswear among flowing ivory fabric. It shows no real patient or procedure.',
+    focal: '50% 40%',
+  },
+  catLaser: {
+    id: 'catLaser', src: `${BASE}films/film-cat-laser.mp4`, poster: `${BASE}films/film-cat-laser-poster.jpg`,
+    width: 640, height: 750, seconds: 8, title: 'Laser and energy treatments',
+    alt: 'AI-generated concept film: a woman rests in a spa towel while a handheld device with a soft red light touches her cheek. It shows no real device, patient or procedure.',
+    focal: '50% 40%',
+  },
 } satisfies Record<string, Film>
 
 export type FilmId = keyof typeof films
