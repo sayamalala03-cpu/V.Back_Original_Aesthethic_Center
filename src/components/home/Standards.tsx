@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { RevealHeading } from '../../animations/RevealHeading'
-import { ImageReveal } from '../../animations/ImageReveal'
 import { Reveal } from '../../animations/Reveal'
-import { Picture } from '../shared/Picture'
+import { FilmFrame } from '../shared/FilmFrame'
+import { films } from '../../data/films'
 import { standards } from '../../data/home'
 import { routes } from '../../lib/routes'
 import { SampleTag } from './Story'
@@ -11,10 +11,10 @@ export function Standards() {
   return (
     <section className="section" id="standards" aria-labelledby="hm-std-h">
       <div className="wrap hm-std-grid">
-        <div className="hm-std-vis" aria-hidden="true">
-          <ImageReveal className="hm-std-a"><Picture id="brand-clinician" sizes="(min-width: 960px) 40vw, 90vw" /></ImageReveal>
-          <ImageReveal className="hm-std-b" delay={0.2}><Picture id="brand-serum" sizes="20vw" style={{ height: '100%' }} /></ImageReveal>
-        </div>
+        <figure className="hm-std-film">
+          <div className="hm-std-film-frame"><FilmFrame film={films.clinician} /></div>
+          <figcaption className="hm-wide-cap"><b>In the clinic</b><span>AI-generated concept film. Not a real clinician or clinic.</span></figcaption>
+        </figure>
         <div className="hm-std-cols">
           <Reveal className="hm-head">
             <p className="eyebrow">Standards &amp; patient experience</p>
