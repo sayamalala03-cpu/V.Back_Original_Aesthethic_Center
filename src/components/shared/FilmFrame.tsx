@@ -8,7 +8,7 @@ import type { Film } from '../../data/films'
  * - Always has a visible pause / play button, so nobody is stuck with motion they cannot stop.
  * - If the file cannot play, the poster image stays.
  */
-export function FilmFrame({ film, preload = 'none' }: { film: Film; /** 'auto' for a film at the top of the page. */ preload?: 'none' | 'metadata' | 'auto' }) {
+export function FilmFrame({ film, preload = 'none', threshold = 0.35 }: { film: Film; /** 'auto' for a film at the top of the page. */ preload?: 'none' | 'metadata' | 'auto'; /** Share of the film that must be on screen to play. Use a small value for a tall background film. */ threshold?: number }) {
   const ref = useRef<HTMLVideoElement>(null)
   const userPaused = useRef(false)
   const [playing, setPlaying] = useState(false)
@@ -26,7 +26,7 @@ export function FilmFrame({ film, preload = 'none' }: { film: Film; /** 'auto' f
           v.pause()
         }
       },
-      { threshold: 0.35 },
+      { threshold },
     )
     io.observe(v)
     return () => io.disconnect()
