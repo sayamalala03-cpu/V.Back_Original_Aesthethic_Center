@@ -241,7 +241,7 @@
   box-shadow: var(--sh-2); transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s;
 }
 @supports not (background: color-mix(in srgb, red 50%, blue)) { .hm-card { background: var(--bg); } }
-.hm-card-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface); }
+.hm-card-img { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: var(--surface); }
 .hm-card-img picture { display: block; width: 100%; height: 100%; }
 .hm-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 .hm-card-num {
@@ -264,3 +264,7 @@
   .hm-card:hover .hm-card-cta i { transform: translateX(6px); }
 }
 @media (prefers-reduced-motion: reduce) { .hm-card, .hm-card-img img, .hm-card-cta i { transition: none; } }
+.hm-card-img .fl-media { position: absolute; inset: 0; height: 100%; border-radius: 0; }
+.hm-card-img .fl-btn { z-index: 3; width: 34px; height: 34px; left: auto; right: 12px; bottom: 12px; }
+.hm-card-img .fl-video { transition: transform 1.2s var(--ease); }
+@media (hover: hover) and (pointer: fine) { .hm-card:hover .hm-card-img .fl-video { transform: scale(1.05); } }

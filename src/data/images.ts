@@ -85,12 +85,12 @@ export const images = {
 
   // treatments
   'treatments-overview': ph('treatments-overview', 'treatments', 1600, 1000, 'the treatments overview image'),
-  'eye-surgery-hero': gen('eye-surgery-hero', 'treatments/eye-surgery', 246, 208, [246], 'a close-up of an eye and eyebrow in soft ivory light, made for the eye surgery chapter. It is not a patient.', 'scene', { focal: '50% 50%' }),
-  'rhinoplasty-hero': gen('rhinoplasty-hero', 'treatments/rhinoplasty', 240, 208, [240], 'a close-up of a nose in profile in soft champagne light, made for the rhinoplasty chapter. It is not a patient.', 'scene', { focal: '30% 50%' }),
+  'eye-surgery-hero': gen('eye-surgery-hero', 'treatments/eye-surgery', 1140, 560, [640, 1140], 'a close-up of eyes behind a sheer white veil in soft ivory light, made for the eye surgery chapter. It is not a patient.', 'scene', { focal: '50% 40%' }),
+  'rhinoplasty-hero': gen('rhinoplasty-hero', 'treatments/rhinoplasty', 1140, 510, [640, 1140], 'a woman in profile with her eyes closed against a champagne backdrop, made for the rhinoplasty chapter. It is not a patient.', 'scene', { focal: '65% 40%' }),
   'face-contouring-hero': gen('face-contouring-hero', 'treatments/face-contouring', 508, 512, [304, 508], 'a woman posing with her hand at her chin, framed by thin gold rings and glass beads. It is not a patient.', 'scene', { focal: '65% 40%' }),
-  'body-hero': gen('body-hero', 'treatments/body', 494, 496, [296, 494], 'a figure in cream sportswear surrounded by flowing translucent fabric, made for the body chapter. It is not a patient.', 'scene', { focal: '50% 50%' }),
-  'petit-hero': gen('petit-hero', 'treatments/petit', 494, 512, [296, 494], 'a glass vial and a syringe with floating golden spheres, a still life for the petit and non-surgical chapter. It illustrates no real product.', 'scene', { focal: '50% 60%' }),
-  'laser-hero': gen('laser-hero', 'treatments/laser', 712, 446, [426, 712], 'a surgical light above a monitor in a clean ivory treatment room, made for the laser and energy-based chapter. It shows no real device or result.', 'scene', { focal: '50% 50%' }),
+  'body-hero': gen('body-hero', 'treatments/body', 1080, 510, [640, 1080], 'a figure in cream sportswear surrounded by flowing ivory fabric, made for the body chapter. It is not a patient.', 'scene', { focal: '50% 50%' }),
+  'petit-hero': gen('petit-hero', 'treatments/petit', 1040, 460, [640, 1040], 'a gloved hand holding a syringe near the lips, made for the petit and non-surgical chapter. It shows no real person, product or result.', 'scene', { focal: '70% 50%' }),
+  'laser-hero': gen('laser-hero', 'treatments/laser', 1065, 440, [640, 1065], 'a woman resting in a spa towel while a handheld device with a soft red light touches her cheek, made for the laser and energy-based chapter. It shows no real device, person or result.', 'scene', { focal: '60% 40%' }),
 
   // team: portrait frames only. Never a stand-in face. Replace each with the person's own supplied photograph.
   'team-mendoza-reyes': ph('team-mendoza-reyes', 'team', 1200, 1500, 'a portrait of Dr. Mendoza-Reyes. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
