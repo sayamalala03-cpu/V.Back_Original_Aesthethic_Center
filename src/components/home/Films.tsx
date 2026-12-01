@@ -6,7 +6,7 @@ import { SampleTag } from './Story'
 import '../../styles/films.css'
 
 /** Layout order. Each film's shape and place in the grid are set in styles/films.css. */
-const order: FilmId[] = ['reception', 'serum', 'portrait', 'room', 'clinician', 'hero']
+const order: FilmId[] = ['portrait', 'serum']
 
 export function Films() {
   return (
@@ -15,7 +15,7 @@ export function Films() {
         <Reveal className="hm-head">
           <p className="eyebrow">Inside V.Back</p>
           <RevealHeading className="hm-h2" id="hm-films-h" parts={[{ text: 'A quiet look' }, { text: 'inside.', em: true }]} />
-          <p className="hm-lede">Six short films set the mood of the clinic: the reception, the treatment room, the skin, the serum and a portrait of radiance.</p>
+          <p className="hm-lede">Two short films set the mood: soft light on skin, and a brand-concept serum.</p>
           <SampleTag>AI-generated concept films</SampleTag>
         </Reveal>
         <div className="fl-grid">
