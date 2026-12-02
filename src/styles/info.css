@@ -9,6 +9,9 @@
 .in-list li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
 .in-list h3 { margin: 0; font: 400 clamp(24px, 2.6vw, 32px)/1.15 var(--font-display); }
 .in-list p { margin: 0; max-width: 56ch; color: var(--ink-soft); }
+.in-body { display: grid; gap: var(--s-2); justify-items: start; }
+.in-list a.btn { margin-top: var(--s-2); }
+.in-list .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .in-list .pg-n { color: var(--accent); }
 .in-block { padding-bottom: var(--s-8); }
 .in-form { display: grid; gap: var(--s-5); max-width: 640px; }

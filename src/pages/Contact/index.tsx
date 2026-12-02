@@ -4,11 +4,7 @@ import { useTitle } from '../../lib/useTitle'
 import '../../styles/pages.css'
 import '../../styles/info.css'
 
-const items = [
-  { n: '01', title: 'Visit', text: 'The address and opening hours would appear here, with a map.' },
-  { n: '02', title: 'Call or message', text: 'The clinic’s phone number and messaging options would appear here.' },
-  { n: '03', title: 'Email', text: 'A contact email and a short reply-time note would appear here.' },
-]
+import { contact } from '../../data/contact'
 
 export default function Contact() {
   useTitle('Contact')
@@ -19,21 +15,35 @@ export default function Contact() {
         <h1 className="pg-h1">
           Get in <em>touch</em>
         </h1>
-        <p className="pg-lede">The simplest way to start is a consultation request. Contact details for a real clinic would be listed below.</p>
-        <p className="pg-sample" role="note">
-          <span className="pg-tag">Sample page</span>
-          V.Back Original is a fictional clinic, so no real address, phone number or email is shown here.
-        </p>
+        <p className="pg-lede">{contact.intro}</p>
       </header>
       <section className="wrap in-block" aria-label="How to reach the clinic">
         <ol className="in-list">
-          {items.map((p) => (
-            <li key={p.n}>
-              <span className="pg-n">{p.n}</span>
-              <h3>{p.title}</h3>
-              <p>{p.text}</p>
-            </li>
-          ))}
+          <li>
+            <span className="pg-n">01</span>
+            <h3>Visit</h3>
+            <div className="in-body">
+            <p>{contact.address}</p>
+            <p>{contact.hours}</p>
+            <p><a className="btn btn-ghost" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer">View on Google Maps<span className="sr-only"> (opens in a new tab)</span></a></p>
+            </div>
+          </li>
+          <li>
+            <span className="pg-n">02</span>
+            <h3>Call or message</h3>
+            <div className="in-body">
+            <p>Phone / SMS: <a className="tlink" href={contact.phoneHref}>{contact.phoneDisplay}</a></p>
+            <p>Facebook / Messenger: <a className="tlink" href={contact.facebookUrl} target="_blank" rel="noopener noreferrer">{contact.facebookName}<span className="sr-only"> (opens in a new tab)</span></a></p>
+            </div>
+          </li>
+          <li>
+            <span className="pg-n">03</span>
+            <h3>Email</h3>
+            <div className="in-body">
+            <p><a className="tlink" href={`mailto:${contact.email}`}>{contact.email}</a></p>
+            <p>{contact.replyNote}</p>
+            </div>
+          </li>
         </ol>
       </section>
       <section className="wrap pg-cta">

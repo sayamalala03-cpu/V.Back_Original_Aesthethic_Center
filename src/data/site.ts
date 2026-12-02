@@ -1,4 +1,6 @@
-/** Brand copy from the clinic's brief. Contact details stay null until verified. */
+import { contact as clinic } from './contact'
+
+/** Brand copy from the clinic's brief. Contact details come from ./contact.ts. */
 export const site = {
   name: 'V.Back Original',
   descriptor: 'Aesthetic Center',
@@ -14,17 +16,16 @@ export const site = {
   },
   /** Shown in the footer on every page. */
   disclaimer:
-    'V.Back Original Aesthetic Center is a fictional clinic created for portfolio demonstration. Every name, line of copy, treatment description and image is sample content. It is not a real medical practice, none of the contact details are real, and nothing on this site is medical advice.',
-  // Unverified. Do not publish any of these until the clinic supplies them.
-  // The footer shows a labeled placeholder for each empty value and never invents one.
+    'V.Back Original Aesthetic Center is a fictional clinic created for portfolio demonstration. Every name, line of copy, treatment description and image is sample content. It is not a real medical practice, and nothing on this site is medical advice.',
+  // Supplied by the site owner in ./contact.ts. Leave a value null to hide it in the footer.
   contact: {
-    address: null as string | null,
+    address: clinic.address as string | null,
     city: null as string | null,
-    phone: null as string | null,
-    email: null as string | null,
+    phone: clinic.phoneDisplay as string | null,
+    email: clinic.email as string | null,
     whatsapp: null as string | null,
-    hours: null as string | null,
-    facebook: null as string | null,
+    hours: clinic.hours as string | null,
+    facebook: clinic.facebookUrl as string | null,
     instagram: null as string | null,
   },
 }
