@@ -1,8 +1,15 @@
+import type React from 'react'
 import { type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { Picture } from '../shared/Picture'
 import { site } from '../../data/site'
 import { routes } from '../../lib/routes'
+
+/** Smooth-scrolls to the next section. A plain "#story" link would fight the router's base path. */
+function toNext(e: React.MouseEvent) {
+  e.preventDefault()
+  document.getElementById('story')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
+}
 
 export function Hero({ intro = false }: { intro?: boolean }) {
   const i = (n: number) => ({ '--i': n }) as CSSProperties
@@ -34,7 +41,7 @@ export function Hero({ intro = false }: { intro?: boolean }) {
           </div>
         </div>
       </div>
-      <div className="hm-cue" aria-hidden="true"><i />Scroll</div>
+      <a className="hm-cue" href="#story" onClick={toNext}><i aria-hidden="true" />Discover V.Back</a>
     </section>
   )
 }
