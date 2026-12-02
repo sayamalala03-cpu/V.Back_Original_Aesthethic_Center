@@ -1,24 +1,61 @@
 /* Home: the "Inside V.Back" films. Uses the variables from global.css and the .hm-* pieces from home.css. */
-.fl-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7) var(--gap); margin-top: var(--s-8); }
+/* Soft ivory to warm beige at the foot, so the next section arrives without a seam. */
+.fl-section { position: relative; padding-top: 0; background:
+  radial-gradient(120% 60% at 85% 0%, color-mix(in srgb, var(--champagne) 55%, transparent), transparent 70%),
+  linear-gradient(180deg, var(--bg) 0%, var(--bg) 72%, var(--surface) 100%); }
+@supports not (background: color-mix(in srgb, red 50%, blue)) { .fl-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg) 72%, var(--surface) 100%); } }
+/* Lead: copy first, portrait beneath on phones; portrait fills the right side on desktop. */
+.fl-lead { position: relative; display: flex; flex-direction: column-reverse; padding-top: calc(var(--nav-h, 72px) + var(--s-6)); }
+.fl-lead-img { display: block; width: 100%; aspect-ratio: 4 / 4.2; object-fit: cover; border-radius: 0 0 var(--r-lg, 28px) var(--r-lg, 28px); }
+.fl-lead-wrap { padding-block: var(--s-6) var(--s-7); }
+.fl-intro { display: grid; gap: var(--s-5); justify-items: start; max-width: 40rem; }
+.fl-eyebrow { display: flex; align-items: center; gap: 16px; width: 100%; }
+.fl-eyebrow::after { content: ''; flex: 0 1 140px; height: 1px; background: var(--gold); opacity: .6; }
+.fl-h { display: grid; gap: .02em; font-size: clamp(44px, 12vw, 96px); letter-spacing: -.025em; }
+.fl-h-line { display: block; }
+.fl-pill { display: inline-flex; align-items: center; gap: 14px; padding: 14px 22px; border: 1px solid color-mix(in srgb, var(--gold) 70%, transparent); border-radius: 999px; font: 600 11px/1.2 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--ink); text-decoration: none; transition: background-color .3s, color .3s; }
+.fl-pill:hover { background: var(--ink); color: var(--bg); }
+.fl-pill:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@supports not (border-color: color-mix(in srgb, red 50%, blue)) { .fl-pill { border-color: var(--gold); } }
+.fl-rule { display: block; width: 72px; height: 1px; background: var(--gold); opacity: .8; }
+.fl-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7) var(--gap); margin-top: var(--s-6); scroll-margin-top: calc(var(--nav-h, 72px) + 16px); }
 .fl { min-width: 0; }
 .fl-fig { margin: 0; display: grid; gap: var(--s-3); }
 .fl-media { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--r-md); }
 .fl-video { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--surface); }
-.fl--portrait .fl-media { aspect-ratio: 4 / 5; }
-.fl--serum .fl-media { aspect-ratio: 1 / 1; }
-.fl-cap { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: 14px; color: var(--ink-soft); }
-.fl-cap b { font: 600 11px/1.3 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+.fl--portrait .fl-media, .fl--serum .fl-media { aspect-ratio: 4 / 5; }
+.fl .fl-media { box-shadow: var(--sh-md, 0 18px 40px -24px rgb(41 37 31 / .35)); }
+.fl .fl-video { transition: transform 1.2s var(--ease); }
+.fl .fl-media:hover .fl-video { transform: scale(1.025); }
+.fl-cap { display: grid; gap: 6px; }
+.fl-no { display: flex; align-items: center; gap: 14px; font: 600 11px/1.4 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent); }
+.fl-no i { flex: 0 1 72px; height: 1px; background: var(--gold); opacity: .6; }
+.fl-desc { font-size: 15px; line-height: 1.55; color: var(--ink-soft); max-width: 38ch; }
 .fl-btn {
   position: absolute; left: 12px; bottom: 12px; width: 40px; height: 40px; display: grid; place-items: center; padding: 0;
   border: 1px solid rgb(255 255 255 / .6); border-radius: 50%; background: rgb(41 37 31 / .55); color: #fff; cursor: pointer;
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: background-color .3s, transform .3s var(--ease);
 }
+.fl .fl-btn { transition: background-color .3s, transform .4s var(--ease), left .4s var(--ease), bottom .4s var(--ease), width .4s var(--ease), height .4s var(--ease); }
+.fl .fl-btn[data-state="paused"] { left: 50%; bottom: 50%; width: 64px; height: 64px; margin: 0 0 -32px -32px; background: rgb(255 255 255 / .28); border-color: rgb(255 255 255 / .75); }
+.fl .fl-btn[data-state="paused"]:hover { background: rgb(255 255 255 / .42); }
 .fl-btn:hover { background: rgb(41 37 31 / .8); transform: scale(1.06); }
 .fl-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.fl-note { margin: var(--s-7) 0 0; max-width: 62ch; font-size: 14px; color: var(--ink-soft); }
+.fl-closing { position: relative; padding-top: var(--s-7); border-top: 1px solid color-mix(in srgb, var(--gold) 35%, transparent); display: grid; gap: var(--s-4); justify-items: center; text-align: center; margin: var(--s-8) auto 0; max-width: 44rem; }
+.fl-quote { margin: 0; font: 300 clamp(28px, 4.4vw, 52px)/1.15 var(--font-display); letter-spacing: -.01em; text-wrap: balance; }
+.fl-quote em { font-style: italic; color: var(--accent); }
+.fl-closing-text { margin: 0; font-size: clamp(16px, 1.4vw, 18px); color: var(--ink-soft); }
+.fl-note { margin: var(--s-3) 0 0; max-width: 56ch; font-size: 13px; color: var(--ink-soft); }
 @media (min-width: 720px) {
-  .fl-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; }
-  .fl--portrait { grid-column: 1 / 7; }
-  .fl--serum { grid-column: 8 / 13; }
+  .fl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .fl--portrait .fl-media, .fl--serum .fl-media { aspect-ratio: 7 / 5; }
 }
-@media (prefers-reduced-motion: reduce) { .fl-btn { transition: none; } }
+@media (min-width: 960px) {
+  .fl-lead { display: block; min-height: clamp(560px, 46vw, 720px); padding-top: calc(var(--nav-h, 72px) + var(--s-7)); }
+  .fl-lead-img { position: absolute; top: 0; right: 0; width: 52%; height: 100%; aspect-ratio: auto; border-radius: 0 0 0 var(--r-lg, 28px); object-position: 50% 30%; }
+  .fl-lead::after { content: ''; position: absolute; inset: 0 auto 0 40%; width: 12%; pointer-events: none; background: linear-gradient(90deg, var(--bg), transparent); }
+  .fl-lead-wrap { position: relative; z-index: 1; padding-block: var(--s-7); }
+  .fl-intro { max-width: 44rem; }
+  .fl-h { font-size: clamp(52px, 4.4vw, 84px); }
+}
+@media (prefers-reduced-motion: reduce) { .fl-btn, .fl .fl-btn, .fl-pill, .fl .fl-video { transition: none; } .fl .fl-media:hover .fl-video { transform: none; } }

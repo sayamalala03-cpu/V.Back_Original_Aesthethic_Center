@@ -64,7 +64,7 @@ export function FilmFrame({ film, preload = 'none', threshold = 0.35 }: { film: 
       >
         <source src={film.src} type="video/mp4" />
       </video>
-      <button type="button" className="fl-btn" onClick={toggle} aria-label={`${playing ? 'Pause' : 'Play'} film: ${film.title}`}>
+      <button type="button" className="fl-btn" data-state={playing ? 'playing' : 'paused'} onClick={toggle} aria-label={`${playing ? 'Pause' : 'Play'} film: ${film.title}`}>
         {playing ? (
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" /></svg>
         ) : (
