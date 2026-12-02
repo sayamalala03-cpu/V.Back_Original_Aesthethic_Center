@@ -8,6 +8,7 @@ export const routes = {
   doctor: (slug: string) => `/doctors/${slug}`,
   results: '/results',
   journal: '/journal',
+  article: (slug: string) => `/journal/${slug}`,
   contact: '/contact',
   consultation: '/consultation',
   privacy: '/privacy',
