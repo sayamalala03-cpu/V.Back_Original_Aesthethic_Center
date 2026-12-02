@@ -6,6 +6,7 @@ import Treatments from './pages/Treatments'
 import Doctors from './pages/Doctors'
 import Results from './pages/Results'
 import Journal from './pages/Journal'
+import JournalArticle from './pages/Journal/Article'
 import Contact from './pages/Contact'
 import Consultation from './pages/Consultation'
 import { DisclaimerPage, PrivacyPage, TermsPage } from './pages/Legal'
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="/doctors/:slug" element={<Doctors />} />
           <Route path={routes.results} element={<Results />} />
           <Route path={routes.journal} element={<Journal />} />
+          <Route path="/journal/:slug" element={<JournalArticle />} />
           <Route path={routes.contact} element={<Contact />} />
           <Route path={routes.consultation} element={<Consultation />} />
           <Route path={routes.privacy} element={<PrivacyPage />} />
