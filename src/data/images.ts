@@ -93,6 +93,10 @@ export const images = {
   'petit-hero': gen('petit-hero', 'treatments/petit', 1040, 460, [640, 1040], 'a gloved hand holding a syringe near the lips, made for the petit and non-surgical chapter. It shows no real person, product or result.', 'scene', { focal: '70% 50%' }),
   'laser-hero': gen('laser-hero', 'treatments/laser', 1065, 440, [640, 1065], 'a woman resting in a spa towel while a handheld device with a soft red light touches her cheek, made for the laser and energy-based chapter. It shows no real device, person or result.', 'scene', { focal: '60% 40%' }),
 
+  // team specialists: AI-generated sample portraits, cropped from one concept image. Replace each with the person's own supplied photograph.
+  'specialist-adrian-santos': gen('specialist-adrian-santos', 'team', 456, 570, [456], 'AI-generated concept portrait of a man in a white coat with a V.Back mark, standing with folded arms against a champagne silk background. He is not a real doctor.', 'portrait', { focal: '50% 22%' }),
+  'specialist-isabella-reyes': gen('specialist-isabella-reyes', 'team', 456, 570, [456], 'AI-generated concept portrait of a woman in a white coat with a V.Back mark, standing with folded arms against a champagne silk background. She is not a real doctor.', 'portrait', { focal: '50% 22%' }),
+  'specialist-camille-navarro': gen('specialist-camille-navarro', 'team', 456, 570, [456], 'AI-generated concept portrait of a woman in a white coat over grey scrubs, standing with folded arms against a champagne silk background. She is not a real doctor.', 'portrait', { focal: '50% 22%' }),
   // team: portrait frames only. Never a stand-in face. Replace each with the person's own supplied photograph.
   'team-mendoza-reyes': ph('team-mendoza-reyes', 'team', 1200, 1500, 'a portrait of Dr. Mendoza-Reyes. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
   'team-santos': ph('team-santos', 'team', 1200, 1500, 'a portrait of Dr. Santos. A sample monogram is shown until a photograph is supplied', 'portrait', { focal: '50% 25%' }),
