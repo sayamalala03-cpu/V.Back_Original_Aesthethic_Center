@@ -28,11 +28,9 @@
 @media (min-width: 640px) { .hm-photo { aspect-ratio: 3 / 2; } }
 .hm-bg, .hm-bg-in { position: absolute; inset: 0; }
 .hm-bg picture { display: block; width: 100%; height: 100%; }
-.hm-bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 74% 40%; }
+.hm-bg .fl-media { position: absolute; inset: 0; border-radius: 0; background: var(--surface); }
+.hm-bg .fl-btn { left: auto; top: 12px; bottom: auto; right: 12px; }
 .hm-bg-in { animation: hm-bg-in 2.2s var(--ease) var(--base) both; transform-origin: 70% 40%; }
-/* After the entrance, a very slow drift, like a camera easing in. Transform only, so it stays cheap on phones. */
-.hm-bg img { animation: hm-drift 28s ease-in-out 3.6s infinite alternate; transform-origin: 74% 40%; will-change: transform; }
-@keyframes hm-drift { from { transform: none; } to { transform: scale(1.045); } }
 @keyframes hm-bg-in { from { transform: scale(1.08); opacity: 0; } to { transform: none; opacity: 1; } }
 .hm-scrim { display: none; }
 .hm-bg-note {
@@ -55,7 +53,10 @@
 
 @media (min-width: 1120px) {
   .hm-hero { display: block; min-height: clamp(560px, 44vw, 100svh); padding-top: 0; }
-  .hm-photo { position: absolute; inset: 0; aspect-ratio: auto; z-index: -2; }
+  .hm-photo { position: absolute; inset: 0; aspect-ratio: auto; z-index: -2; background: var(--bg); }
+  /* The film fills the right 62%; its left edge melts into the ivory ground that carries the words. */
+  .hm-bg { left: auto; width: 62%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%); mask-image: linear-gradient(90deg, transparent 0, #000 24%); }
+  .hm-bg .fl-btn { top: auto; bottom: 64px; right: max(var(--gut), 20px); }
   .hm-bg-note { right: max(var(--gut), 20px); bottom: 20px; font-size: 12px; }
   .hm-scrim {
     display: block; position: absolute; inset: 0; z-index: -1; pointer-events: none;
@@ -188,7 +189,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .hm-curtain { display: none; }
-  .hm-bg-in, .hm-bg img, .hm-ln-in, .hm-in, .hm-ring, .hm-stage .hm-fallback { animation: none; }
+  .hm-bg-in, .hm-ln-in, .hm-in, .hm-ring, .hm-stage .hm-fallback { animation: none; }
 }
 
 /* ---------- Story: the reception film as the section background ---------- */

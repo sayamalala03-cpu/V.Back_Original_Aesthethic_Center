@@ -27,6 +27,12 @@ export interface Film {
 }
 
 export const films = {
+  heroLoop: {
+    id: 'heroLoop', src: `${BASE}films/film-hero-loop.mp4`, poster: `${BASE}films/film-hero-loop-poster.jpg`,
+    width: 1200, height: 878, seconds: 5, title: 'The V.Back team',
+    alt: 'AI-generated concept film: three women in soft beige clothing stand together in a bright ivory-and-gold reception and smile gently at the camera. They are not real patients, clients or staff, and the room is not a real clinic.',
+    focal: '50% 30%',
+  },
   hero: {
     id: 'hero', src: `${BASE}films/film-hero.mp4`, poster: `${BASE}films/film-hero-poster.jpg`,
     width: 576, height: 720, seconds: 16, title: 'Radiance',
