@@ -1,7 +1,9 @@
 import type React from 'react'
 import { type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
-import { Picture } from '../shared/Picture'
+import { FilmFrame } from '../shared/FilmFrame'
+import { films } from '../../data/films'
+import '../../styles/films.css'
 import { site } from '../../data/site'
 import { routes } from '../../lib/routes'
 
@@ -18,10 +20,10 @@ export function Hero({ intro = false }: { intro?: boolean }) {
     <section className="hm-hero" data-intro={intro ? 'true' : 'false'} aria-labelledby="hm-h1">
       {/* The photograph. Photo on top on phones and tablets; the full background on desktop. */}
       <div className="hm-photo">
-        <div className="hm-bg" aria-hidden="true">
-          <div className="hm-bg-in"><Picture id="hero-main" sizes="100vw" style={{ height: '100%' }} /></div>
+        <div className="hm-bg">
+          <div className="hm-bg-in"><FilmFrame film={films.heroLoop} preload="auto" /></div>
         </div>
-        <p className="hm-bg-note">AI-generated concept image. Not real people or a real clinic.</p>
+        <p className="hm-bg-note">AI-generated concept film. Not real people or a real clinic.</p>
       </div>
       {/* A soft wash (desktop only) so the headline is always easy to read */}
       <div className="hm-scrim" aria-hidden="true" />
