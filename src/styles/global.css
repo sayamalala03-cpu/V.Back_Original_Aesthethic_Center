@@ -2,11 +2,13 @@
 
 :root {
   /* Brand colours as plain variables, so any stylesheet can use them. */
-  --ivory: #F8F5EF;
-  --champagne: #E8D8BD;
-  --gold: #B88A42;
-  --orange: #D97736;
-  --charcoal: #29251F;
+  --ivory: #f7f3e9;
+  --champagne: #d8c6ac; /* now the 30% beige. The old name stays so no stylesheet breaks */
+  --beige: #d8c6ac;     /* 30%: panels, frames, lines on dark */
+  --saffron: #d4a017;   /* 10%: CTA, lines, icons, hover. Fills and graphics only, never body text */
+  --gold: #d4a017;
+  --orange: #d4a017;
+  --charcoal: #40372D;
 
   /* Fonts. Also declared in tokens.css, repeated here so they always exist
      even if Tailwind leaves out theme values that no utility class uses. */
@@ -14,15 +16,15 @@
   --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   /* Theme (light) */
-  --bg: #F8F5EF;
-  --surface: #F1EADC;
-  --ink: #29251F;
-  --ink-soft: #5A5348;
-  --accent: #7F5C1B;
-  --line: rgb(41 37 31 / .16);
-  --btn-bg: #29251F;
-  --btn-fg: #F8F5EF;
-  --glass: rgb(248 245 239 / .72);
+  --bg: #f7f3e9;
+  --surface: #eee6d7;
+  --ink: #40372d;
+  --ink-soft: #6b6154;
+  --accent: #7a5c00;
+  --line: rgb(64 55 45 / .16);
+  --btn-bg: #40372d;
+  --btn-fg: #f7f3e9;
+  --glass: rgb(247 243 233 / .72);
   --shadow-rgb: 58 40 20;
   color-scheme: light;
 
@@ -69,12 +71,12 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #1C1915;
-    --surface: #29251F;
-    --ink: #F8F5EF;
-    --ink-soft: #C9BFAE;
-    --accent: #D9B26A;
-    --line: rgb(248 245 239 / .16);
-    --btn-bg: #F8F5EF;
+    --surface: #40372d;
+    --ink: #f7f3e9;
+    --ink-soft: #d8c6ac;
+    --accent: #d4a017;
+    --line: rgb(247 243 233 / .16);
+    --btn-bg: #f7f3e9;
     --btn-fg: #1C1915;
     --glass: rgb(28 25 21 / .66);
     --shadow-rgb: 0 0 0;
@@ -84,12 +86,12 @@
 
 :root[data-theme="dark"] {
   --bg: #1C1915;
-  --surface: #29251F;
-  --ink: #F8F5EF;
-  --ink-soft: #C9BFAE;
-  --accent: #D9B26A;
-  --line: rgb(248 245 239 / .16);
-  --btn-bg: #F8F5EF;
+  --surface: #40372d;
+  --ink: #f7f3e9;
+  --ink-soft: #d8c6ac;
+  --accent: #d4a017;
+  --line: rgb(247 243 233 / .16);
+  --btn-bg: #f7f3e9;
   --btn-fg: #1C1915;
   --glass: rgb(28 25 21 / .66);
   --shadow-rgb: 0 0 0;

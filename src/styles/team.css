@@ -54,22 +54,22 @@
 /* ---------- Specialists (sample placeholders) ---------- */
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .sp-head { display: grid; gap: 18px; justify-items: center; text-align: center; margin: 0 auto clamp(40px, 6vw, 72px); max-width: 60rem; }
-.sp-eyebrow { display: flex; align-items: center; gap: 20px; width: 100%; margin: 0; font: 600 12px/1.3 var(--font-body); letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+.sp-eyebrow { display: flex; align-items: center; gap: 20px; width: 100%; margin: 0; font: 600 12px/1.3 var(--font-body); letter-spacing: .3em; text-transform: uppercase; color: var(--accent); }
 .sp-eyebrow::before, .sp-eyebrow::after { content: ''; flex: 1; height: 1px; background: var(--gold); opacity: .5; }
 .sp-h1 { margin: 0; font: 300 clamp(38px, 6.2vw, 80px)/1.02 var(--font-display); letter-spacing: -.02em; text-wrap: balance; }
-.sp-h1 em { font-style: italic; color: var(--gold); }
+.sp-h1 em { font-style: italic; color: var(--accent); }
 .sp-sub { margin: 0; max-width: 52ch; color: var(--ink-soft); font-size: clamp(16px, 1.4vw, 19px); }
 .sp-notice { max-width: 60ch; }
 .sp-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(40px, 6vw, 64px) var(--gap, 28px); max-width: 1180px; margin: 0 auto; }
 @media (min-width: 640px) { .sp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 960px) { .sp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .sp-card { display: grid; gap: 22px; text-align: center; }
-.sp-media { display: block; overflow: hidden; border-radius: var(--r-lg, 24px); background: var(--surface); aspect-ratio: 4 / 5; box-shadow: 0 24px 48px -32px rgb(41 37 31 / .4); }
+.sp-media { display: block; overflow: hidden; border-radius: var(--r-lg, 24px); background: var(--surface); aspect-ratio: 4 / 5; box-shadow: 0 24px 48px -32px rgb(64 55 45 / .4); }
 .sp-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; transition: transform 1.2s var(--ease); }
 .sp-card:hover .sp-media img { transform: scale(1.035); }
 .sp-body { display: grid; gap: 8px; justify-items: center; }
 .sp-name { margin: 0; font: 400 clamp(26px, 2.4vw, 34px)/1.1 var(--font-display); }
-.sp-role { margin: 0; font: 600 11px/1.4 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.sp-role { margin: 0; font: 600 11px/1.4 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--accent); }
 .sp-bio { margin: 0; max-width: 30ch; color: var(--ink-soft); }
 .sp-rule { display: block; width: 56px; height: 1px; background: var(--gold); opacity: .7; margin: 6px 0; }
 .sp-link { display: inline-flex; align-items: center; min-height: 44px; font: 600 15px/1.4 var(--font-body); color: var(--ink); text-decoration: none; transition: color .3s, letter-spacing .4s var(--ease); }
@@ -81,7 +81,7 @@
 .sp-philosophy, .sp-cta { display: grid; gap: 16px; justify-items: center; text-align: center; margin: clamp(64px, 9vw, 120px) auto 0; max-width: 46rem; }
 .sp-philosophy .t-bio, .sp-cta .t-bio { text-align: center; }
 .sp-quote { margin: 0; font: 300 clamp(30px, 4.6vw, 56px)/1.1 var(--font-display); letter-spacing: -.01em; text-wrap: balance; }
-.sp-quote em { font-style: italic; color: var(--gold); }
+.sp-quote em { font-style: italic; color: var(--accent); }
 .sp-cta { padding-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--line); }
 .sp-cta-h { margin: 0; font: 400 clamp(28px, 3.6vw, 44px)/1.1 var(--font-display); }
 .sp-drafts { margin-top: clamp(64px, 9vw, 120px); }

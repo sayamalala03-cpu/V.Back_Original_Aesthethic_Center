@@ -27,9 +27,9 @@
 @media (min-width: 640px) { .rs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 960px) { .rs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .rs-card { display: grid; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg, 24px); overflow: hidden; transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
-.rs-card:hover { transform: translateY(-4px); box-shadow: 0 28px 48px -32px rgb(41 37 31 / .4); }
+.rs-card:hover { transform: translateY(-4px); box-shadow: 0 28px 48px -32px rgb(64 55 45 / .4); }
 .rs-card-body { display: grid; gap: 6px; justify-items: center; text-align: center; padding: var(--s-5) var(--s-4) var(--s-6); }
-.rs-cat { margin: 0; font: 600 11px/1.4 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.rs-cat { margin: 0; font: 600 11px/1.4 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--accent); }
 .rs-title { margin: 0; font: 400 clamp(24px, 2.2vw, 30px)/1.15 var(--font-display); }
 .rs-cap { margin: 0; color: var(--ink-soft); font-size: 15px; }
 .rs-tag { margin-top: 8px; font: 600 10px/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); border: 1px dashed var(--accent); border-radius: 999px; padding: 6px 10px; }
@@ -43,7 +43,7 @@
 .cmp-bar { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: rgb(255 255 255 / .9); pointer-events: none; }
 .cmp-knob { position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 6px 18px rgb(0 0 0 / .22); transition: transform .3s var(--ease); }
 .cmp:hover .cmp-knob { transform: scale(1.08); }
-.cmp-pill { position: absolute; bottom: 14px; padding: 6px 12px; border-radius: 999px; font: 600 10px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: #fff; background: rgb(41 37 31 / .45); pointer-events: none; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.cmp-pill { position: absolute; bottom: 14px; padding: 6px 12px; border-radius: 999px; font: 600 10px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: #fff; background: rgb(64 55 45 / .45); pointer-events: none; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 .cmp-pill--b { left: 14px; }
 .cmp-pill--a { right: 14px; }
 .cmp-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
