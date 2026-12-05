@@ -90,11 +90,11 @@ export default function HeroBottle({ onState }: Props) {
     const lc = document.createElement('canvas'); lc.width = 768; lc.height = 504
     const x = lc.getContext('2d')
     if (x) {
-      x.fillStyle = '#F4ECDC'; x.fillRect(0, 0, 768, 504)
-      x.strokeStyle = '#C9A46A'; x.lineWidth = 5; x.strokeRect(22, 22, 724, 460)
-      x.fillStyle = '#2B221B'; x.textAlign = 'center'
+      x.fillStyle = '#f7f3e9'; x.fillRect(0, 0, 768, 504)
+      x.strokeStyle = '#d4a017'; x.lineWidth = 5; x.strokeRect(22, 22, 724, 460)
+      x.fillStyle = '#40372d'; x.textAlign = 'center'
       x.font = '500 150px "Cormorant Garamond", Georgia, serif'; x.fillText('V.Back', 384, 270)
-      x.fillStyle = '#7A5A34'; x.font = '600 24px Manrope, system-ui, sans-serif'; x.fillText('ORIGINAL AESTHETIC CENTER', 384, 340)
+      x.fillStyle = '#6b6154'; x.font = '600 24px Manrope, system-ui, sans-serif'; x.fillText('ORIGINAL AESTHETIC CENTER', 384, 340)
     }
     const tex = new CanvasTexture(lc); tex.colorSpace = SRGBColorSpace; tex.anisotropy = 4
     const label = new Mesh(

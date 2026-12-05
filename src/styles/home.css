@@ -163,9 +163,9 @@
 @media (min-width: 960px) { .hm-std-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: calc(var(--gap) * 3); } }
 
 /* ---------- Booking ---------- */
-.hm-book { background: var(--charcoal); color: #F3EBDD; }
+.hm-book { background: var(--charcoal); color: #f7f3e9; }
 .hm-book .eyebrow { color: var(--champagne); }
-.hm-book .hm-lede { color: #B9AB96; }
+.hm-book .hm-lede { color: #d8c6ac; }
 .hm-book .hm-h2 em { color: var(--champagne); }
 
 /* ---------- Hover and focus states (devices that can hover) ---------- */
@@ -195,7 +195,7 @@
 /* ---------- Story: the reception film as the section background ---------- */
 .hm-story {
   position: relative; isolation: isolate; overflow: hidden;
-  --ink: #F6EFE3; --ink-soft: #D9CDBA; --accent: #E8D8BD; --line: rgb(255 255 255 / .22);
+  --ink: #f7f3e9; --ink-soft: #d8c6ac; --accent: #d8c6ac; --line: rgb(255 255 255 / .22);
   color: var(--ink);
 }
 .hm-story-bg { position: absolute; inset: 0; z-index: -2; background: #1d1813; }
@@ -208,8 +208,8 @@
 @media (min-width: 960px) {
   .hm-story-scrim { background: linear-gradient(90deg, rgb(20 16 12 / .8) 0%, rgb(20 16 12 / .62) 55%, rgb(20 16 12 / .5) 100%); }
 }
-.hm-story .hm-ph { color: var(--champagne); border-color: rgb(232 216 189 / .55); }
-.hm-story-note { margin: var(--s-7) auto 0; font-size: 12px; letter-spacing: .03em; color: #CFC3AF; }
+.hm-story .hm-ph { color: var(--champagne); border-color: rgb(216 198 172 / .55); }
+.hm-story-note { margin: var(--s-7) auto 0; font-size: 12px; letter-spacing: .03em; color: #d8c6ac; }
 
 /* ---------- Specialties: the Radiance film stays in view behind the list while you scroll ---------- */
 .hm-specialties { position: relative; isolation: isolate; }
@@ -217,7 +217,7 @@
 .hm-spec-bg .fl-media { position: sticky; top: 0; height: 100vh; height: 100svh; border-radius: 0; background: var(--surface); }
 .hm-spec-bg .fl-btn { left: auto; right: max(var(--gut), 16px); bottom: 24px; }
 .hm-spec-scrim { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: color-mix(in srgb, var(--bg) 80%, transparent); }
-@supports not (background: color-mix(in srgb, red 50%, blue)) { .hm-spec-scrim { background: rgb(248 245 239 / .8); } }
+@supports not (background: color-mix(in srgb, red 50%, blue)) { .hm-spec-scrim { background: rgb(247 243 233 / .8); } }
 .hm-spec-note { margin: var(--s-6) 0 0; font-size: 12px; letter-spacing: .03em; color: var(--ink-soft); }
 
 /* ---------- Personalized care: wide treatment-room film ---------- */
@@ -253,7 +253,7 @@
 .hm-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 .hm-card-num {
   position: absolute; left: 16px; top: 16px; padding: 6px 12px; border-radius: 999px; font: 600 11px/1 var(--font-body); letter-spacing: .2em;
-  color: var(--ink); background: rgb(248 245 239 / .86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  color: var(--ink); background: rgb(247 243 233 / .86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
 .hm-card-body { display: grid; align-content: start; gap: var(--s-2); padding: var(--s-5) var(--s-5) var(--s-6); flex: 1; }
 .hm-card-body .hm-kind { margin: 0; }

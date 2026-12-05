@@ -51,7 +51,7 @@
 .btn-sm { min-height: 40px; padding: 0 20px; font-size: 14px; }
 .btn-lg { min-height: 56px; padding: 0 36px; font-size: 16px; }
 
-/* Primary call to action: gold fill, charcoal text (4.8:1), one orange status dot. */
+/* Primary call to action: gold fill, charcoal text (4.8:1), one dark status dot. */
 .btn-cta { background: var(--gold); border-color: var(--gold); color: var(--charcoal); position: relative; overflow: hidden; isolation: isolate; }
 .btn-cta .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--orange); flex: none; box-shadow: 0 0 0 0 rgb(217 119 54 / .5); animation: cta-pulse 2.8s var(--ease) infinite; }
 .btn-cta::before {
@@ -201,7 +201,7 @@ html.menu-open .site-nav {
   cursor: pointer;
   transition: color .3s, background .3s;
 }
-.mega-toggle:hover, .mega-toggle[aria-expanded="true"] { color: var(--ink); background: rgb(184 138 66 / .16); }
+.mega-toggle:hover, .mega-toggle[aria-expanded="true"] { color: var(--ink); background: rgb(212 160 23 / .16); }
 .chev { transition: transform .45s var(--ease); }
 .mega-toggle[aria-expanded="true"] .chev, .m-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
 
@@ -362,7 +362,7 @@ html.menu-open .site-nav {
 /* ---------- Footer ---------- */
 .site-footer {
   background: var(--charcoal);
-  color: #F3EBDD;
+  color: #f7f3e9;
   padding-block: clamp(56px, 8vw, 104px) 32px;
 }
 .site-footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
@@ -372,7 +372,7 @@ html.menu-open .site-nav {
   gap: var(--s-6);
   justify-items: start;
   padding-bottom: var(--s-8);
-  border-bottom: 1px solid rgb(232 216 189 / .2);
+  border-bottom: 1px solid rgb(216 198 172 / .2);
 }
 @media (min-width: 768px) {
   .foot-top-row { grid-template-columns: minmax(0, 1fr) auto; align-items: end; justify-items: end; }
@@ -381,7 +381,7 @@ html.menu-open .site-nav {
 .foot-brand { display: grid; gap: var(--s-3); align-content: start; }
 .foot-mark { margin: 0; font: 300 clamp(56px, 9vw, 128px)/.9 var(--font-display); color: var(--champagne); letter-spacing: -.01em; }
 .foot-mark i { font-style: italic; color: var(--gold); }
-.foot-sub { margin: 0; font: 600 11px/1 var(--font-body); letter-spacing: .28em; text-transform: uppercase; color: #B9AB96; }
+.foot-sub { margin: 0; font: 600 11px/1 var(--font-body); letter-spacing: .28em; text-transform: uppercase; color: #d8c6ac; }
 .foot-statement { margin: var(--s-3) 0 0; font: 300 clamp(22px, 2.4vw, 30px)/1.25 var(--font-display); max-width: 24ch; }
 
 .foot-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7); }
@@ -391,14 +391,14 @@ html.menu-open .site-nav {
 .foot-h { margin: 0 0 var(--s-4); font: 600 12px/1.2 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--champagne); }
 .foot-rows + .foot-h { margin-top: var(--s-6); }
 .foot-list { display: grid; gap: 10px; margin: 0 0 var(--s-5); padding: 0; list-style: none; }
-.foot-list a { color: #F3EBDD; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: color .3s, text-decoration-color .3s; }
+.foot-list a { color: #f7f3e9; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: color .3s, text-decoration-color .3s; }
 .foot-list a:hover { color: var(--champagne); text-decoration-color: currentColor; }
-.foot-list small { display: block; font: 600 11px/1.3 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: #B9AB96; }
+.foot-list small { display: block; font: 600 11px/1.3 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: #d8c6ac; }
 
 /* Treatment categories: numbered, serif, set like a table of contents. */
 .foot-cats { gap: 0; }
-.foot-cats li { border-top: 1px solid rgb(232 216 189 / .16); }
-.foot-cats li:last-child { border-bottom: 1px solid rgb(232 216 189 / .16); }
+.foot-cats li { border-top: 1px solid rgb(216 198 172 / .16); }
+.foot-cats li:last-child { border-bottom: 1px solid rgb(216 198 172 / .16); }
 .foot-cats a { display: flex; align-items: baseline; gap: var(--s-4); padding: 11px 0; font: 300 clamp(20px, 2vw, 26px)/1.2 var(--font-display); text-decoration: none; }
 .foot-cats small { display: inline; color: var(--gold); }
 @media (hover: hover) and (pointer: fine) {
@@ -407,18 +407,18 @@ html.menu-open .site-nav {
 }
 
 /* Placeholder rows: clearly not real, never a link. */
-.foot-note { margin: 0; max-width: 30ch; color: #B9AB96; font-size: 15px; line-height: 1.6; }
-.foot-ph { color: #B9AB96; font-style: italic; font-size: 15px; }
+.foot-note { margin: 0; max-width: 30ch; color: #d8c6ac; font-size: 15px; line-height: 1.6; }
+.foot-ph { color: #d8c6ac; font-style: italic; font-size: 15px; }
 
 .foot-disclaimer {
   display: grid;
   gap: var(--s-3);
   padding: var(--s-5) var(--s-6);
-  border: 1px dashed rgb(232 216 189 / .4);
+  border: 1px dashed rgb(216 198 172 / .4);
   border-radius: var(--r-md);
   max-width: 880px;
 }
-.foot-disclaimer p { margin: 0; color: #D9CDB8; font-size: 15px; line-height: 1.65; }
+.foot-disclaimer p { margin: 0; color: #d8c6ac; font-size: 15px; line-height: 1.65; }
 .foot-tag { justify-self: start; display: inline-flex; align-items: center; gap: 10px; font: 600 11px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--champagne); }
 .foot-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); }
 
@@ -429,12 +429,12 @@ html.menu-open .site-nav {
   justify-content: space-between;
   gap: 12px var(--s-6);
   padding-top: var(--s-6);
-  border-top: 1px solid rgb(232 216 189 / .2);
-  color: #B9AB96;
+  border-top: 1px solid rgb(216 198 172 / .2);
+  color: #d8c6ac;
   font-size: 14px;
 }
 .foot-legal { display: flex; flex-wrap: wrap; gap: 6px var(--s-5); margin: 0; padding: 0; list-style: none; }
-.foot-legal a { color: #D9CDB8; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size .4s var(--ease), color .3s; }
+.foot-legal a { color: #d8c6ac; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size .4s var(--ease), color .3s; }
 .foot-legal a:hover { background-size: 100% 1px; color: var(--champagne); }
 .foot-top {
   border: 0;
