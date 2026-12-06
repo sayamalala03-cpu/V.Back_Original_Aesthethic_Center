@@ -1,7 +1,7 @@
 /* Sample inner pages: About, Contact, Journal, Consultation. Builds on pages.css. */
 .in-split { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7); align-items: start; padding-bottom: var(--s-8); }
 .in-split figure { margin: 0; }
-.in-split figcaption { margin-top: var(--s-3); font-size: 13px; color: var(--ink-soft); }
+.in-split figcaption { margin-top: var(--s-3); font-size: 14px; color: var(--ink-soft); }
 .in-split .in-pics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); align-items: end; }
 .in-split .in-pics figure:nth-child(2) { margin-bottom: var(--s-8); }
 .in-text p { margin: 0 0 var(--s-4); max-width: 58ch; color: var(--ink-soft); font-size: 18px; line-height: 1.7; }

@@ -5,10 +5,10 @@
 .hm-h2 em, .hm-h3 em, .hm-h1 em { font-style: italic; color: var(--accent); }
 .hm-lede { margin: 0; font-size: clamp(18px, 1.7vw, 21px); color: var(--ink-soft); max-width: 56ch; }
 .hm-body { margin: 0; max-width: 62ch; color: var(--ink-soft); }
-.hm-ph {
-  display: inline-flex; align-items: center; font: 600 11px/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase;
-  padding: 6px 11px; border: 1px dashed var(--accent); color: var(--accent); border-radius: var(--r-pill); max-width: 100%;
-}
+/* Static labels ("Sample content", "AI-generated ...") are plain editorial text with a short rule, not pills.
+   Pill shapes are kept for things you can press. */
+.hm-ph { display: inline-flex; align-items: center; gap: 10px; font: 600 11px/1.4 var(--font-body); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); max-width: 100%; }
+.hm-ph::before { content: ""; flex: none; width: 22px; height: 1px; background: currentColor; opacity: .7; }
 .hm-btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
 /* ---------- Hero ----------
@@ -34,12 +34,12 @@
 @keyframes hm-bg-in { from { transform: scale(1.08); opacity: 0; } to { transform: none; opacity: 1; } }
 .hm-scrim { display: none; }
 .hm-bg-note {
-  position: absolute; z-index: 2; right: 12px; bottom: 12px; max-width: calc(100% - 24px); margin: 0; padding: 6px 12px; border-radius: 999px;
-  font-size: 11px; line-height: 1.3; letter-spacing: .03em; color: var(--ink-soft); background: rgb(var(--scrim) / .82);
+  position: absolute; z-index: 2; right: 12px; bottom: 12px; max-width: calc(100% - 24px); margin: 0; padding: 6px 10px; border-radius: var(--r-sm);
+  font-size: 12px; line-height: 1.35; letter-spacing: .03em; color: var(--ink-soft); background: rgb(var(--scrim) / .82);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
 
-.hm-hero-grid { display: block; padding-block: var(--s-8) clamp(48px, 9vw, 88px); }
+.hm-hero-grid { display: block; padding-block: var(--s-6) clamp(48px, 9vw, 88px); }
 .hm-hero-copy { position: relative; z-index: 5; display: grid; gap: var(--s-5); justify-items: start; max-width: 40rem; }
 .hm-h1 { margin: 0; font: 300 clamp(44px, 11vw, 68px)/.98 var(--font-display); letter-spacing: -.02em; }
 .hm-ln { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
@@ -57,7 +57,7 @@
   /* The film fills the right 62%; its left edge melts into the ivory ground that carries the words. */
   .hm-bg { left: auto; width: 62%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%); mask-image: linear-gradient(90deg, transparent 0, #000 24%); }
   .hm-bg .fl-btn { top: auto; bottom: 64px; right: max(var(--gut), 20px); }
-  .hm-bg-note { right: max(var(--gut), 20px); bottom: 20px; font-size: 12px; }
+  .hm-bg-note { right: max(var(--gut), 20px); bottom: 20px; font-size: 13px; }
   .hm-scrim {
     display: block; position: absolute; inset: 0; z-index: -1; pointer-events: none;
     background:
@@ -208,8 +208,8 @@
 @media (min-width: 960px) {
   .hm-story-scrim { background: linear-gradient(90deg, rgb(20 16 12 / .8) 0%, rgb(20 16 12 / .62) 55%, rgb(20 16 12 / .5) 100%); }
 }
-.hm-story .hm-ph { color: var(--champagne); border-color: rgb(216 198 172 / .55); }
-.hm-story-note { margin: var(--s-7) auto 0; font-size: 12px; letter-spacing: .03em; color: #d8c6ac; }
+.hm-story .hm-ph { color: var(--champagne); }
+.hm-story-note { margin: var(--s-7) auto 0; font-size: 14px; letter-spacing: .03em; color: #d8c6ac; }
 
 /* ---------- Specialties: the Radiance film stays in view behind the list while you scroll ---------- */
 .hm-specialties { position: relative; isolation: isolate; }
@@ -218,7 +218,7 @@
 .hm-spec-bg .fl-btn { left: auto; right: max(var(--gut), 16px); bottom: 24px; }
 .hm-spec-scrim { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: color-mix(in srgb, var(--bg) 80%, transparent); }
 @supports not (background: color-mix(in srgb, red 50%, blue)) { .hm-spec-scrim { background: rgb(247 243 233 / .8); } }
-.hm-spec-note { margin: var(--s-6) 0 0; font-size: 12px; letter-spacing: .03em; color: var(--ink-soft); }
+.hm-spec-note { margin: var(--s-6) 0 0; font-size: 14px; letter-spacing: .03em; color: var(--ink-soft); }
 
 /* ---------- Personalized care: wide treatment-room film ---------- */
 .hm-ap-wide { margin-top: var(--s-9, var(--s-8)); }
@@ -227,7 +227,7 @@
 .hm-wide-media .fl-media { aspect-ratio: 16 / 10; border-radius: 0; }
 .hm-wide-media .fl-video { object-position: 50% 62%; }
 @media (min-width: 720px) { .hm-wide-media .fl-media { aspect-ratio: 21 / 9; } }
-.hm-wide-cap { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: 13px; color: var(--ink-soft); }
+.hm-wide-cap { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: 14px; color: var(--ink-soft); }
 .hm-wide-cap b { font: 600 11px/1.3 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
 
 /* ---------- Standards: the clinic film is the highlight ---------- */
@@ -252,7 +252,7 @@
 .hm-card-img picture { display: block; width: 100%; height: 100%; }
 .hm-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 .hm-card-num {
-  position: absolute; left: 16px; top: 16px; padding: 6px 12px; border-radius: 999px; font: 600 11px/1 var(--font-body); letter-spacing: .2em;
+  position: absolute; left: 16px; top: 16px; padding: 6px 10px; border-radius: var(--r-sm); font: 600 11px/1 var(--font-body); letter-spacing: .2em;
   color: var(--ink); background: rgb(247 243 233 / .86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
 .hm-card-body { display: grid; align-content: start; gap: var(--s-2); padding: var(--s-5) var(--s-5) var(--s-6); flex: 1; }
