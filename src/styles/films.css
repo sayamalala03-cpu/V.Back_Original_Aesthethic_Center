@@ -5,9 +5,10 @@
   linear-gradient(180deg, var(--bg) 0%, var(--bg) 72%, var(--surface) 100%); }
 @supports not (background: color-mix(in srgb, red 50%, blue)) { .fl-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg) 72%, var(--surface) 100%); } }
 /* Lead: copy first, portrait beneath on phones; portrait fills the right side on desktop. */
-.fl-lead { position: relative; display: flex; flex-direction: column-reverse; padding-top: calc(var(--nav-h, 72px) + var(--s-6)); }
+.fl-lead { position: relative; display: flex; flex-direction: column; padding-top: var(--nav-h, 68px); }
 .fl-lead-img { display: block; width: 100%; aspect-ratio: 4 / 4.2; object-fit: cover; border-radius: 0 0 var(--r-lg, 28px) var(--r-lg, 28px); }
 .fl-lead-wrap { padding-block: var(--s-6) var(--s-7); }
+/* Phones: the portrait leads, then headline, text and button, all in one column. */
 .fl-intro { display: grid; gap: var(--s-5); justify-items: start; max-width: 40rem; }
 .fl-eyebrow { display: flex; align-items: center; gap: 16px; width: 100%; }
 .fl-eyebrow::after { content: ''; flex: 0 1 140px; height: 1px; background: var(--gold); opacity: .6; }
@@ -18,7 +19,7 @@
 .fl-pill:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 @supports not (border-color: color-mix(in srgb, red 50%, blue)) { .fl-pill { border-color: var(--gold); } }
 .fl-rule { display: block; width: 72px; height: 1px; background: var(--gold); opacity: .8; }
-.fl-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7) var(--gap); margin-top: var(--s-6); scroll-margin-top: calc(var(--nav-h, 72px) + 16px); }
+.fl-grid { display: grid; grid-template-columns: minmax(0, 1fr); margin-inline: calc(var(--gut) * -.4); gap: var(--s-7) var(--gap); margin-top: var(--s-6); scroll-margin-top: calc(var(--nav-h, 72px) + 16px); }
 .fl { min-width: 0; }
 .fl-fig { margin: 0; display: grid; gap: var(--s-3); }
 .fl-media { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--r-md); }
@@ -47,7 +48,7 @@
 .fl-closing-text { margin: 0; font-size: clamp(16px, 1.4vw, 18px); color: var(--ink-soft); }
 .fl-note { margin: var(--s-3) 0 0; max-width: 56ch; font-size: 14px; color: var(--ink-soft); }
 @media (min-width: 720px) {
-  .fl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .fl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; margin-inline: 0; }
   .fl--portrait .fl-media, .fl--serum .fl-media { aspect-ratio: 7 / 5; }
 }
 @media (min-width: 960px) {
