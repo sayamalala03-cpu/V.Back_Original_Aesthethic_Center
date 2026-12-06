@@ -45,7 +45,7 @@
 .fl-quote { margin: 0; font: 300 clamp(28px, 4.4vw, 52px)/1.15 var(--font-display); letter-spacing: -.01em; text-wrap: balance; }
 .fl-quote em { font-style: italic; color: var(--accent); }
 .fl-closing-text { margin: 0; font-size: clamp(16px, 1.4vw, 18px); color: var(--ink-soft); }
-.fl-note { margin: var(--s-3) 0 0; max-width: 56ch; font-size: 13px; color: var(--ink-soft); }
+.fl-note { margin: var(--s-3) 0 0; max-width: 56ch; font-size: 14px; color: var(--ink-soft); }
 @media (min-width: 720px) {
   .fl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .fl--portrait .fl-media, .fl--serum .fl-media { aspect-ratio: 7 / 5; }
