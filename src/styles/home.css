@@ -203,10 +203,20 @@
 .hm-story-bg .fl-btn { left: auto; right: max(var(--gut), 16px); bottom: 56px; z-index: 3; }
 .hm-story-scrim {
   position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(180deg, rgb(20 16 12 / .72) 0%, rgb(20 16 12 / .6) 50%, rgb(20 16 12 / .78) 100%);
+  background:
+    radial-gradient(120% 55% at 50% 40%, rgb(20 16 12 / .5), transparent 75%),
+    linear-gradient(180deg, rgb(20 16 12 / .8) 0%, rgb(20 16 12 / .72) 50%, rgb(20 16 12 / .86) 100%);
 }
+/* On phones the film's gold wall logo would sit right behind the words, so the frame is slid to the lobby and flowers. */
+@media (max-width: 959px) { .hm-story-bg .fl-video { object-position: 12% 50% !important; } }
+/* On wide screens the frame is enlarged from its left edge, which moves the wall logo to the right of the text column. */
+@media (min-width: 960px) { .hm-story-bg .fl-video { transform: scale(1.3); transform-origin: 0% 45%; } }
+.hm-story .hm-statement, .hm-story .hm-h3, .hm-story .hm-body, .hm-belief-txt p { text-shadow: 0 1px 20px rgb(20 16 12 / .5); }
+.hm-story .hm-body { font-size: clamp(17px, 1.5vw, 19px); line-height: 1.75; }
+.hm-story .hm-body, .hm-belief-txt p { line-height: 1.75; }
+.hm-story-text { gap: var(--s-6); }
 @media (min-width: 960px) {
-  .hm-story-scrim { background: linear-gradient(90deg, rgb(20 16 12 / .8) 0%, rgb(20 16 12 / .62) 55%, rgb(20 16 12 / .5) 100%); }
+  .hm-story-scrim { background: linear-gradient(90deg, rgb(20 16 12 / .84) 0%, rgb(20 16 12 / .7) 55%, rgb(20 16 12 / .5) 100%); }
 }
 .hm-story .hm-ph { color: var(--champagne); }
 .hm-story-note { margin: var(--s-7) auto 0; font-size: 14px; letter-spacing: .03em; color: #d8c6ac; }
